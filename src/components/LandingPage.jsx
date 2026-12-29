@@ -2,6 +2,7 @@ import { FaLongArrowAltUp } from "react-icons/fa";
 import { motion } from "framer-motion";
 import React from "react";
 
+
 const LandingPage = () => {
   const titles = ["We Create", "Eye-opening", "presentations"];
   const below = ["For public and private companies", "From the first pitch to IPO"];
